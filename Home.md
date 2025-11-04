@@ -27,20 +27,15 @@ ClothesPlus is a powerful Bukkit/Paper plugin that allows players to customize t
 
 ### Installation
 
-1. Download ClothesPlus from [SpigotMC](https://www.spigotmc.org/) or [GitHub Releases](https://github.com/Turretedash7/ClothesPlus)
+1. Download ClothesPlus from [BuiltByBit](https://builtbybit.com/resources/clothesplus-wardrobe-plugin.32757/) or [Polymart](https://polymart.org/product/8102/clothesplus)
 2. Place the `.jar` file in your server's `plugins/` folder
 3. Restart your server
-4. Configure MineSkin API key in `config.yml` (required for skin changes)
-5. Grant permissions to players: `wardrobeclothes.use`
-
-### First Steps
-
-```
-/clothes         - Open the main clothing menu
-/clothes create  - Start character creator
-/outfits         - Manage saved outfits
-/clothes help    - View all available commands
-```
+4. Join discord to get your license key: https://discord.gg/8FBCfbVG4c
+5. Added license key in `mclicense`
+6. Restart the server again to activate
+7. Add your MineSkin API key in `config.yml` (get one for free at [mineskin.org](https://mineskin.org)) or pay for premium key for higher rate limits
+8. (Optional) Configure additional settings in `config.yml`
+9. Enjoy customizing your characters!
 
 ---
 
@@ -84,7 +79,7 @@ ClothesPlus is a powerful Bukkit/Paper plugin that allows players to customize t
 
 ### Recommended Setup
 - **Paper 1.20.1+** for best performance and features
-- **MineSkin API key** (free) for skin generation
+- **MineSkin API key** (free or paid) for skin generation
 - **MySQL** (optional) for cross-server outfit storage
 
 ---
@@ -99,6 +94,7 @@ Create unique characters with a step-by-step wizard:
 4. Add hairstyles
 5. Customize clothing
 6. Preview in real-time with NPC
+7. All steps are customizable via creator config
 
 ### Clothing Categories
 - **👕 Tops** - Shirts, t-shirts, tank tops, sweaters
@@ -106,14 +102,13 @@ Create unique characters with a step-by-step wizard:
 - **👖 Bottoms** - Pants, shorts, skirts, leggings
 - **👟 Footwear** - Shoes, boots, sandals, sneakers
 - **🎩 Headwear** - Hats, caps, helmets, crowns
-- **💍 Accessories** - Glasses, jewelry, bags, scarves
-- **💪 Body Mods** - Muscles, tattoos, scars
+- **💍 Accessories** - Glasses, jewelry, bags, scarves (Coming Soon)
+- **💪 Body Mods** - Muscles, tattoos, scars (Coming Soon)
 - **🦶 Body Parts** - Skin tones, facial features
 
 ### Outfit System
-- Save unlimited outfits per player
+- Save unlimited outfits per player (configurable limit)
 - Quick-swap between saved outfits
-- Share outfits with friends
 - Token-based economy (optional)
 - Search and filter saved outfits
 
@@ -156,11 +151,8 @@ Designed for modern server networks:
 - **Vault** - For economy integration (outfit tokens)
 - **MySQL/MariaDB** - For cross-server outfit storage
 - **LuckPerms** - For advanced permission management
-
-### Soft Dependencies
-- **Citizens** - Enhanced NPC integration
-- **ModelEngine** - Custom model support
-- **MythicMobs** - Clothing for mythic creatures
+- **Nexo** - Used for custom textures (if needed)
+- **Itemsadder** - Used for custom textures (if needed)
 
 ---
 
@@ -198,7 +190,6 @@ mineskin:
 accessories_limit: 5                # Max accessories per player
 developer:
   logging: false                    # Enable debug logging
-  avatar: true                      # Enable preview system
 ```
 
 ---
@@ -222,15 +213,9 @@ See [Permissions](Permissions) page for complete list.
 
 ### Get Help
 - **📖 Wiki** - You're here! Browse documentation
-- **🐛 Bug Reports** - [GitHub Issues](https://github.com/Turretedash7/ClothesPlus/issues)
-- **💡 Feature Requests** - [GitHub Discussions](https://github.com/Turretedash7/ClothesPlus/discussions)
-- **💬 Discord** - Join our community server (link coming soon)
-
-### Contributing
-- **🎨 Create Overlays** - Submit custom clothing designs
-- **🌍 Translations** - Help translate to your language
-- **🐛 Report Bugs** - Help us improve the plugin
-- **📝 Documentation** - Improve the wiki
+- **🐛 Bug Reports** - [Discord](https://discord.gg/8FBCfbVG4c)
+- **💡 Feature Requests** - [Discord](https://discord.gg/8FBCfbVG4c)
+- **💬 Discord** - Join our community server [Discord](https://discord.gg/8FBCfbVG4c)
 
 ---
 
@@ -243,31 +228,13 @@ ClothesPlus is proprietary software. See [LICENSE](License) for terms.
 ## 🙏 Credits
 
 ### Development Team
+- **Amon** - Owner, Project Manager, Lead Developer & Creator
 - **TurretedAsh7** - Lead Developer & Creator
 - **Contributors** - Thanks to all who have contributed!
 
 ### Special Thanks
 - **MineSkin.org** - For the amazing skin generation API
-- **Paper Team** - For the excellent server platform
 - **Community** - For feedback, testing, and support
-
-### Powered By
-- [MineSkin API](https://mineskin.org) - Skin generation
-- [Adventure API](https://docs.adventure.kyori.net/) - Modern text components
-- [Paper API](https://papermc.io) - Enhanced Bukkit platform
-
----
-
-## 🔄 Latest Updates
-
-### Version 2.5.2 (Current)
-- ✅ **Velocity Proxy Support** - Full compatibility with Velocity networks
-- ✅ **Arclight Support** - Works on Forge+Bukkit hybrid servers
-- ✅ **Enhanced Caching** - 3-tier cache system for instant performance
-- ✅ **Improved Skin Refresh** - Better skin synchronization
-- ✅ **Bug Fixes** - Various stability improvements
-
-See [Changelog](Changelog) for full version history.
 
 ---
 
@@ -281,7 +248,6 @@ See [Changelog](Changelog) for full version history.
 | [Configuration →](Configuration) | Configure the plugin |
 | [API →](API) | Developer documentation |
 | [Troubleshooting →](Troubleshooting) | Fix common issues |
-| [GitHub →](https://github.com/Turretedash7/ClothesPlus) | Source code & releases |
 
 ---
 
@@ -294,5 +260,4 @@ Made with ❤️ for the Minecraft community
 *Last Updated: November 4, 2025*
 
 </div>
-
 
