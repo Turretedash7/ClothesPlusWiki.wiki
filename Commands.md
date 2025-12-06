@@ -81,15 +81,6 @@
 
 ---
 
-## Avatar Commands
-
-| Command | Description | Permission |
-|---------|-------------|------------|
-| `/avatar [url]` | Render a flat skin in chat | `wardrobeclothes.avatar` |
-| `/avatariso <url\|name\|uuid>` | Render an isometric full-body in chat | `wardrobeclothes.avatar` |
-
----
-
 ## Admin Commands
 
 ### Token Management
@@ -130,14 +121,10 @@
 
 | Command | Description | Permission |
 |---------|-------------|------------|
-| `/clothes cache status` | View cache status | `wardrobeclothes.cache` |
-| `/clothes cache stop [player]` | Stop cache operations | `wardrobeclothes.admin` |
-| `/clothes cache continue` | Resume cache operations | `wardrobeclothes.admin` |
 | `/clothes cache delete <player\|all>` | Delete cached skins | `wardrobeclothes.cache` |
 
 **Examples:**
 ```
-/clothes cache status
 /clothes cache delete Steve
 /clothes cache delete all
 ```
@@ -154,7 +141,6 @@ The `/clothes` command has several aliases:
 - `/clothing`
 - `/clothe`
 - `/cloth`
-- `/skinwardrobe`
 
 The `/npcpreview` command has several aliases:
 - `/preview`
