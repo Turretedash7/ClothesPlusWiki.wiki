@@ -11,7 +11,6 @@
 | `wardrobeclothes.use` | Access to basic clothes commands and wardrobe GUI | op |
 | `wardrobeclothes.outfits` | Access to outfit management GUI (`/outfits`) | op |
 | `wardrobeclothes.npc` | Use NPC preview feature (`/npcpreview`) | op |
-| `wardrobeclothes.avatar` | Use avatar rendering commands | true |
 
 ---
 
