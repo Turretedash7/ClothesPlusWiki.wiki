@@ -61,21 +61,8 @@ Grant yourself admin access:
 ### 5. Test
 
 1. Join your server
-2. Run `/clothes` to open the wardrobe
+2. Run `/wardrobe` to open the wardrobe
 3. Run `/clothes create` to test character creator
-
----
-
-## Essential Configuration
-
-In `config.yml`:
-
-```yaml
-base_skin: false              # false = use player's Mojang skin
-strip_second_layer: true      # remove conflicting overlay layers
-use_base_skin_parts: true     # replace covered body parts
-accessories_limit: 5          # max accessories per player
-```
 
 ---
 
@@ -84,7 +71,7 @@ accessories_limit: 5          # max accessories per player
 For multi-server networks:
 
 1. Install ClothesPlus on each backend server
-2. Use the same license key on all servers
+2. Use the same license key on all servers. (Do make sure to ask for more IP access for keys in discord.)
 3. Configure MySQL for shared outfit storage:
 
 ```yaml
@@ -95,23 +82,6 @@ database:
   database: "clothesplus"
   username: "clothesplus_user"
   password: "your_password"
-```
-
----
-
-## Expected File Structure
-
-After first launch:
-
-```
-plugins/ClothesPlus/
-├── config.yml
-├── creator.yml
-├── guis.yml
-├── mclicense
-├── overlays/
-├── player_data/
-└── cache/
 ```
 
 ---
@@ -137,7 +107,7 @@ Check console for success messages:
 ### Skins Not Changing
 - Verify MineSkin API key is correct
 - Check server has internet access
-- Run `/clothes cache clear`
+- Run `/clothes cache delete all`
 
 ### Players Can't Use Commands
 - Grant `wardrobeclothes.use` permission
