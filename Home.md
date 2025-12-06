@@ -37,9 +37,9 @@ ClothesPlus lets players customize their character's appearance with clothing, a
 | [Commands](Commands) | Command reference |
 | [Permissions](Permissions) | Permission nodes |
 | [Configuration](Configuration) | Plugin settings |
-| [API](API) | Developer docs |
-| [Troubleshooting](Troubleshooting) | Common issues |
-
+| [API](API) | Developer docs (Coming Soon) |
+| [Troubleshooting](Troubleshooting) (Coming Soon) | Common issues |
+| [Resourcepack setup] (Coming Soon) | Resourcepack management |
 ---
 
 ## Compatibility
