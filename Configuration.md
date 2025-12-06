@@ -78,14 +78,6 @@ Get your free API key at [mineskin.org](https://mineskin.org)
 # false = Use player's actual Mojang skin as the base
 base_skin: true
 ```
-
-**Recommended Settings:**
-
-| Use Case | base_skin | Description |
-|----------|-----------|-------------|
-| Roleplay servers | `true` | Consistent character looks |
-| Survival servers | `false` | Players keep their unique skins |
-
 ---
 
 ### Skin Tone Detection
