@@ -110,15 +110,9 @@ strip_second_layer: false
 Advanced hybrid skin mode:
 
 ```yaml
-# Replace covered body parts with base skin (alex.png/steve.png)
-# Only use when base_skin: false AND strip_second_layer: true
+# Replace certain body parts with clothing not everything when set true.
 use_base_skin_parts: false
 ```
-
-**How it works:**
-- Player's unique features (face, uncovered areas) remain
-- Covered body parts use standardized base skin
-- Creates consistent overlay appearance
 
 ---
 
@@ -138,7 +132,7 @@ allow-auto-fit: true
 ```yaml
 # When player removes ALL overlays, reset to their original Mojang skin
 # true = Returns to their Minecraft account skin
-# false = Keeps the base skin (steve.png/alex.png)
+# false = Keeps the base skin (steve.png/alex.png) Make player look naked
 reset_to_mojang_when_empty: true
 ```
 
@@ -152,6 +146,7 @@ ClothesPlus has three independent cache systems:
 
 ```yaml
 shared_cache:
+  # This is used when base_skin:true
   # Cache clothing combinations to disk
   # Reduces MineSkin API calls significantly
   enabled: true
@@ -170,21 +165,21 @@ creator_cache:
 
 ```yaml
 base_skin_cache:
-  # Player-specific cache for base_skin:true mode
   # Each player gets their own cache folder
   enabled: true
 ```
 
 **Cache Tips:**
 - Keep all caches enabled for best performance
-- Clear caches with `/clothes cache clear` if you update overlays
+- Clear caches with `/clothes cache delete all or /clothes cache delete (user)`
+- Shared Cache doesn't delete, you have to manuel delete all the files in the shared cache folder
 - Caches work independently of each other
 
 ---
 
 ## NPC Preview
 
-Settings for the `/wardrobe` preview NPC:
+Settings for the `/npcpreview` preview NPC:
 
 ```yaml
 npcpreview:
@@ -231,7 +226,8 @@ Extract bundled overlays from plugin JAR:
 
 ```yaml
 overlay_extract:
-  # Set to true to extract bundled overlays on next startup
+  # Set to true to extract bundled overlays on /clothes reload. Server may lag during extraction
+  # This will add in default clothesplus overlay pack to your server
   # Automatically resets to false after extraction
   enabled: false
 ```
@@ -282,30 +278,6 @@ allow-auto-fit: true
 reset_to_mojang_when_empty: false
 ```
 
-### Survival Server
-
-```yaml
-base_skin: false
-apply_skin_tone: true
-strip_second_layer: true
-use_base_skin_parts: true
-allow-auto-fit: true
-reset_to_mojang_when_empty: true
-```
-
-### Network/Velocity Server
-
-```yaml
-base_skin: true
-mysql:
-  enabled: true
-  # ... your database settings
-shared_cache:
-  enabled: true
-base_skin_cache:
-  enabled: true
-```
-
 ---
 
 ## Common Configuration Issues
@@ -314,7 +286,7 @@ base_skin_cache:
 
 1. Check MineSkin API key is correct
 2. Verify `mineskin.api-key` has no extra spaces
-3. Run `/clothes cache clear`
+3. Run `/clothes cache delete all or /clothes cache delete (user)`
 
 ### Clothing Looks Wrong
 
@@ -326,12 +298,6 @@ base_skin_cache:
 
 1. Check `allow-auto-fit: true`
 2. Verify player has overlay permissions
-
-### Performance Issues
-
-1. Enable all cache systems
-2. Reduce `accessories_limit`
-3. Set `developer.logging: false`
 
 ---
 
